@@ -26,7 +26,7 @@
 ### 🏅 The headline stuff
 
 <a href="https://summerofcode.withgoogle.com/">
-  <img src="https://img.shields.io/badge/Google_Summer_of_Code-2026_%40_Jitsi-F9A03C?style=for-the-badge&logo=google&logoColor=white" alt="GSoC 2026" />
+  <img src="https://img.shields.io/badge/Google_Summer_of_Code-2026_%40_Jitsi-F9A03C?style=flat&logo=google&logoColor=white" alt="GSoC 2026" />
 </a>
 <a href="https://www.sih.gov.in/">
   <img src="https://img.shields.io/badge/🏆_Smart_India_Hackathon_2025-WINNER-FFD700?style=for-the-badge&labelColor=000000" alt="SIH 2025 Winner" />
